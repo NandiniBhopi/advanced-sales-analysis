@@ -1,0 +1,7 @@
+order_id,order_date,customer,product,category,price,quantity,city
+1,2024-01-05,Amit,Laptop,Electronics,50000,1,Mumbai
+2,2024-01-10,Nikita,Mobile,Electronics,20000,2,Pune
+3,2024-02-15,Rahul,Tablet,Electronics,30000,1,Delhi
+4,2024-02-20,Amit,Mobile,Electronics,20000,1,Mumbai
+5,2024-03-10,Nikita,Laptop,Electronics,50000,1,Pune
+6,2024-03-18,Rahul,Mobile,Electronics,20000,,Delhi
